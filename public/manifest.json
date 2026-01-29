@@ -1,0 +1,20 @@
+{
+  "name": "إدارة حلقات القرآن الكريم",
+  "short_name": "حلقات القرآن",
+  "description": "تطبيق إدارة حلقات تحفيظ القرآن الكريم للمعلمين",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/quran-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
